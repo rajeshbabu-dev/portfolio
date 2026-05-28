@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rajesh Babu Kammari - Java Fullstack Developer Portfolio">
+    <title>Rajesh Babu | Java Fullstack Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="blob-bg"></div>
+    <div class="blob-bg blob-2"></div>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">&lt;Rajesh /&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content hidden">
+                <p class="greeting">Hi, my name is</p>
+                <h1 class="name">Rajesh Babu Kammari.</h1>
+                <h2 class="role">I build things for the web.</h2>
+                <p class="summary">
+                    I'm a passionate fresher and a recent B.Tech CSE graduate. Currently, I'm diving deep into Java
+                    Fullstack development, focusing on building robust backend systems and seamless user experiences.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">Check out my work</a>
+                    <a href="#contact" class="btn btn-outline">Get in touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2 class="section-title hidden">About Me</h2>
+            <div class="about-content hidden">
+                <div class="about-text">
+                    <p>Hello! My name is Rajesh and I enjoy creating things that live on the internet. My interest in
+                        web and software development started during my time pursuing a B.Tech in Computer Science and
+                        Engineering.</p>
+                    <p>As a fresher with a strong foundational grasp of Object-Oriented Programming, I've primarily
+                        focused my attention on the Java ecosystem. Right now, my main goal is to master Java Fullstack
+                        development to build scalable applications.</p>
+                    <p>I am actively seeking opportunities where I can apply my skills, learn from experienced
+                        professionals, and contribute to impactful projects.</p>
+                </div>
+                <div class="about-image-container">
+                    <div class="about-image">
+                        <img src="images/WhatsApp Image 2026-05-28 at 11.28.11 AM.jpeg" alt="Rajesh Babu"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 6px;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <h2 class="section-title hidden">My Skills</h2>
+            <div class="skills-container hidden">
+                <div class="skill-category">
+                    <h3>Languages & Core</h3>
+                    <ul class="skill-list">
+                        <li><i class="fa-brands fa-java skill-icon"></i> Java</li>
+                        <li><i class="fa-solid fa-code skill-icon"></i> Object-Oriented Programming</li>
+                        <li><i class="fa-brands fa-js skill-icon"></i> JavaScript (Learning)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Frameworks & Tools</h3>
+                    <ul class="skill-list">
+                        <li><i class="fa-brands fa-envira skill-icon"></i> Spring Boot</li>
+                        <li><i class="fa-brands fa-html5 skill-icon"></i> HTML & CSS</li>
+                        <li><i class="fa-brands fa-git-alt skill-icon"></i> Git & GitHub</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 class="section-title hidden">Featured Projects</h2>
+            <div class="projects-grid">
+
+                <!-- E-Commerce Project (Highlighted) -->
+                <div class="project-card hidden featured">
+                    <div class="project-content">
+                        <p class="project-overline">Featured Project</p>
+                        <h3 class="project-title">E-Commerce Backend System</h3>
+                        <div class="project-description">
+                            <p>A comprehensive Java Spring Boot e-commerce practice project featuring dedicated product
+                                and customer services. It utilizes a CSV-backed data storage mechanism to manage
+                                inventories and customer profiles efficiently.</p>
+                        </div>
+                        <ul class="project-tech-list">
+                            <li>Java</li>
+                            <li>Spring Boot</li>
+                            <li>CSV Data Processing</li>
+                            <li>OOP</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/rajeshbabu-dev/e-commerce" target="_blank"
+                                aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- E-Commerce App -->
+                <div class="project-card hidden">
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce App</h3>
+                        <div class="project-description">
+                            <p>Maven-based Java e-commerce application with layered architecture for managing customers,
+                                products, orders, authentication, and CSV-backed data.</p>
+                        </div>
+                        <ul class="project-tech-list">
+                            <li>Java</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/rajeshbabu-dev/e-commerce-app" target="_blank"
+                                aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- E-Commerce Webpage -->
+                <div class="project-card hidden">
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce Webpage</h3>
+                        <div class="project-description">
+                            <p>A responsive e-commerce landing page built with HTML and CSS, featuring a modern
+                                storefront layout, product showcase, navigation, and promotional sections.</p>
+                        </div>
+                        <ul class="project-tech-list">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/rajeshbabu-dev/e-commerce-webpage" target="_blank"
+                                aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ecommerce -->
+                <div class="project-card hidden">
+                    <div class="project-content">
+                        <h3 class="project-title">Ecommerce</h3>
+                        <div class="project-description">
+                            <p>Java Spring Boot e-commerce practice project with product/customer services and
+                                CSV-backed data</p>
+                        </div>
+                        <ul class="project-tech-list">
+                            <li>Java</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/rajeshbabu-dev/ecommerce" target="_blank"
+                                aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ecommerce Mongo -->
+                <div class="project-card hidden">
+                    <div class="project-content">
+                        <h3 class="project-title">Ecommerce Mongo</h3>
+                        <div class="project-description">
+                            <p>Spring Boot e-commerce customer service backed by MongoDB, with customer documents, DTO
+                                mapping, repository access, and service-layer persistence.</p>
+                        </div>
+                        <ul class="project-tech-list">
+                            <li>Java</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/rajeshbabu-dev/ecommerce-mongo" target="_blank"
+                                aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OOP Practice -->
+                <div class="project-card hidden">
+                    <div class="project-content">
+                        <h3 class="project-title">Object-Oriented Programming</h3>
+                        <div class="project-description">
+                            <p>Implementations of real-world problems utilizing Object-Oriented Programming principles
+                                in Java.</p>
+                        </div>
+                        <ul class="project-tech-list">
+                            <li>Java</li>
+                            <li>OOP Design</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/rajeshbabu-dev/object-oriented-programming" target="_blank"
+                                aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SQL For Beginners -->
+                <div class="project-card hidden">
+                    <div class="project-content">
+                        <h3 class="project-title">SQL For Beginners</h3>
+                        <div class="project-description">
+                            <p>My coding exercise solutions for the SQL for Beginners course | Powered by TrainingMug
+                            </p>
+                        </div>
+                        <ul class="project-tech-list">
+                            <li>SQL</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/rajeshbabu-dev/sql-for-beginners" target="_blank"
+                                aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="more-projects hidden">
+                <a href="https://github.com/rajeshbabu-dev" target="_blank" class="btn btn-outline">View Archive on
+                    GitHub</a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact hidden">
+            <h2 class="section-title">Get In Touch</h2>
+
+            <p>
+                I'm currently looking for new opportunities as a fresher.
+                Whether you have a question, an opportunity, or just want to say hi,
+                I'll try my best to get back to you!
+            </p>
+
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rajeshbabu0030@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary contact-btn">
+                Say Hello
+            </a>
+        </section>
+
+        <footer>
+            <div class="social-links">
+
+                <a href="https://github.com/rajeshbabu-dev" target="_blank" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/rajesh-babu-kammari/" target="_blank" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rajeshbabu0030@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+
+            </div>
+
+            <p>Designed & Built by Rajesh Babu Kammari</p>
+        </footer>
+
+        <script src="script.js"></script>
+</body>
+
+</html>
